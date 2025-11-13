@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    line-height: 1.5;
+    background-color: #26263a;
+}
+
+.start {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    align-items: center;
+    background-color: #26263a;
+}
+
+.salikh {
+    margin-left: 0;
+    font-size: 22px;
+}
+
+.headh {
+    display: flex;
+    gap: 2rem;
+    font-size: 18px;
+}
+
+.logo_1,
+.navlogo {
+    font-size: 22px;
+}
+
+
+.parent {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;         
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.child_1 {
+    width: 100%;
+    max-width: 420px;        
+    background-color: #26263a;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.yellow {
+    background-color: #f8760b;
+    width: 200px;
+    height: 5px;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+#jamessize {
+    font-size: 40px;
+    margin-bottom: 1rem;
+}
+
+#im {
+    font-size: 22px;
+}
+
+.circleimg {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.zindexp {
+    display: flex;
+    flex-wrap: wrap;
+    width: 90%;
+    margin: 20px auto;
+    background-color: #3e3e57;
+    border-radius: 10px;
+    padding: 20px;
+    justify-content: center;
+    gap: 10px;
+}
+
+.zindexc {
+    background-color: white;
+    border-radius: 8px;
+    padding: 10px;
+    width: 150px;
+}
+
+.zindexpic {
+    width: 100%;
+    height: auto;
+}
+
+.footerp {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px 10px;
+}
+
+.footerc {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+}
+
+#divp {
+    max-width: 350px;
+}
+
+.numberp {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.numberc {
+    text-align: center;
+}
+
+.finaldiv {
+    font-size: 1.4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.arrow {
+    color: #f8760b;
+}
+
+.lastpara {
+    font-size: 16px;
+    color: #ddd;
+}
+
+@media (max-width: 768px) {
+
+    .start {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .headh {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 16px;
+    }
+
+    .child_1 {
+        padding: 20px;
+    }
+
+    #jamessize {
+        font-size: 30px;
+    }
+
+    #im {
+        font-size: 18px;
+    }
+
+    .finaldiv {
+        font-size: 1.2rem;
+    }
+}
